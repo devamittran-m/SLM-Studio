@@ -1,0 +1,6 @@
+# Only needed to train models or run trained ones.
+# For an NVIDIA card, install the matching PyTorch build first: https://pytorch.org/get-started/locally/
+torch>=2.6
+transformers>=5.0
+peft>=0.18
+accelerate>=1.0
