@@ -213,3 +213,14 @@ def test_failed_job_is_reported_and_frees_the_app(api, monkeypatch):
     r = run(api, pid, mid)
     assert r["status"] == "failed" and r["error"] == "It broke."
     ok(api.delete(f"/api/projects/{pid}"))
+
+
+def test_published_demo_is_up_to_date(tmp_path):
+    """If this fails, run: python demo/build.py"""
+    import runpy
+    from pathlib import Path
+    root = Path(__file__).parent.parent
+    runpy.run_path(str(root / "demo" / "build.py"))["build"](tmp_path / "docs")
+    for f in (tmp_path / "docs").rglob("*"):
+        if f.is_file():
+            assert (root / "docs" / f.relative_to(tmp_path / "docs")).read_bytes() == f.read_bytes(), f.name

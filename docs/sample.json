@@ -1,0 +1,356 @@
+{
+ "name": "Sort office messages (sample)",
+ "instruction": "Sort this message to a small law office. Reply with exactly one label: new client, appointment, billing, documents, urgent.",
+ "examples": [
+  {
+   "input": "Can I sign the papers online",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "The sheriff is here to evict us right now",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "I think I was charged twice on my last invoice",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "The closing is in thirty minutes and the buyer is backing out",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "Can you refund the unused part of my retainer",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "The link to the shared folder has expired",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "How long will our first meeting take",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "Can you email me a copy of my will",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "Do you charge for short phone calls",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "Your invoice has the wrong address on it",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "I was served papers and have to answer by tomorrow morning",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "I need a notarized copy of the power of attorney",
+   "output": "documents",
+   "split": "test"
+  },
+  {
+   "input": "Is the office open on Saturday for meetings",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "Can I pay my bill in monthly payments",
+   "output": "billing",
+   "split": "test"
+  },
+  {
+   "input": "The police are at my house right now, what do I do",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "Could I book an hour with my attorney next week",
+   "output": "appointment",
+   "split": "test"
+  },
+  {
+   "input": "The court deadline is today and I have not heard from you",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "I cannot open the PDF you sent",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "I uploaded the photos from the accident",
+   "output": "documents",
+   "split": "test"
+  },
+  {
+   "input": "Attached is the signed agreement you asked for",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "Do you have anything open earlier on Friday",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "When is my balance due",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "Did you receive the medical records from the hospital",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "I was hurt in a car accident last month and need a lawyer",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "Looking for a lawyer to look over a contract before I agree to it",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "Where do I send my tax returns",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "My neighbor built a fence on my land, can your firm help",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "My father passed away and we need help with his estate",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "Please send me a receipt for my payment",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "Do you offer a free first consultation",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "My ex took the kids and will not bring them back today",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "I need to cancel my appointment tomorrow",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "My credit card was declined, can I pay another way",
+   "output": "billing",
+   "split": "test"
+  },
+  {
+   "input": "Can my wife join the meeting on Tuesday",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "Where should I park when I come in for my meeting",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "A friend recommended you for a landlord dispute I am having",
+   "output": "new client",
+   "split": "test"
+  },
+  {
+   "input": "Immigration officers are at my work asking for me",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "My hearing is in one hour and nobody is here",
+   "output": "urgent",
+   "split": "test"
+  },
+  {
+   "input": "The other driver is threatening me, I need help now",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "Can your firm represent me in small claims court",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "How much experience do you have with custody cases",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "Do you need the original deed or is a scan fine",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "Which forms do I need to bring for the closing",
+   "output": "documents",
+   "split": "test"
+  },
+  {
+   "input": "What is your hourly rate this year",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "My bank account was frozen this morning and rent is due today",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "I am at the courthouse and my lawyer has not shown up",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "What time is my meeting with Ms. Reyes",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "I am starting a company and need legal help setting it up",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "Please call immediately, the judge moved my trial to today",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "Is it possible to meet by video instead of in person",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "I missed our call, can we set another time",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "Could you explain the hours on this invoice",
+   "output": "billing",
+   "split": "test"
+  },
+  {
+   "input": "How much is left in my retainer",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "Can we move our meeting to Thursday afternoon",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "I would like to hire someone to write my will",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "Please send the final version of the lease",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "There is a typo in my name on the contract draft",
+   "output": "documents",
+   "split": "test"
+  },
+  {
+   "input": "I am running fifteen minutes late for our 2 pm",
+   "output": "appointment",
+   "split": "test"
+  },
+  {
+   "input": "I have just been arrested and need someone to call me",
+   "output": "urgent",
+   "split": "test"
+  },
+  {
+   "input": "I mailed a check last week, did it arrive",
+   "output": "billing",
+   "split": "test"
+  },
+  {
+   "input": "Please reschedule me to any day after the 12th",
+   "output": "appointment",
+   "split": "test"
+  },
+  {
+   "input": "Do you take employment cases? My boss let me go after I complained",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "Are you accepting new clients for divorce cases",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "I got a letter saying I am being sued and have never used a lawyer",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "Please confirm my appointment for Monday morning",
+   "output": "appointment",
+   "split": "train"
+  },
+  {
+   "input": "They are locking me out of my apartment this minute",
+   "output": "urgent",
+   "split": "train"
+  },
+  {
+   "input": "I found the missing bank statements, how do I get them to you",
+   "output": "documents",
+   "split": "train"
+  },
+  {
+   "input": "I want to adopt my stepson, is that something you do",
+   "output": "new client",
+   "split": "train"
+  },
+  {
+   "input": "I need an itemized bill for my insurance company",
+   "output": "billing",
+   "split": "train"
+  },
+  {
+   "input": "What is this 85 dollar filing fee on my statement",
+   "output": "billing",
+   "split": "train"
+  }
+ ]
+}

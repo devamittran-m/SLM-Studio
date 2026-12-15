@@ -7,6 +7,12 @@ This is version 0.1, an early prototype. Project data is not encrypted yet, so d
 - [REQUIREMENTS.md](REQUIREMENTS.md): what it must do and why
 - [FEATURES.md](FEATURES.md): what is built, what is unproven, what is next
 
+## Try the demo
+
+Open https://devamittran-m.github.io/SLM-Studio/ in any browser. It uses made-up messages and the example matcher. Training and Ollama need the desktop app.
+
+After changing the interface or sample, run `python demo/build.py` to update the demo in `docs/`.
+
 ## Run it
 
 You need Python 3.11 or newer.
